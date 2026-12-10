@@ -4,6 +4,8 @@ An AI agent that organizes my Gmail. It sorts every new email into my labels, wo
 
 **It sorted my whole backlog: 6,547 emails for $1.54, taking my inbox from 6,494 emails to 60.** It has no way to send or delete an email, and I can undo what it does.
 
+*Here is a GIF walking through all the main features of the agent on the web page*
+
 ![A walk through the web page: sorting new emails, the to-do list, drafting a reply with the Drafter and the Critic, approving a new label, and the History page](docs/demo.gif)
 
 *The real app, with made-up emails and Claude's real answers to them. For this recording a stand-in took Gmail's place, so no real inbox was touched. About 3 minutes, looping.*
